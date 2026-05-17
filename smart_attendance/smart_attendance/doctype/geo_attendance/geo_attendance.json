@@ -11,7 +11,26 @@
   "employee",
   "employee_name",
   "user_id",
-  "employee_branch"
+  "employee_branch",
+  "attendance_information_section",
+  "attendance_date",
+  "attendance_time",
+  "verify_attendance",
+  "gps_information_section",
+  "latitude",
+  "longitude",
+  "distance_in_meters",
+  "device_information_section",
+  "device_name",
+  "device_verified",
+  "verification_result_section",
+  "verified_branch",
+  "is_cross_branch",
+  "verification_status",
+  "verification_message",
+  "system_audit_section",
+  "created_by_ip",
+  "browser_info"
  ],
  "fields": [
   {
@@ -40,6 +59,7 @@
    "reqd": 1
   },
   {
+   "fetch_from": "employee.user_id",
    "fieldname": "user_id",
    "fieldtype": "Link",
    "in_list_view": 1,
@@ -48,16 +68,124 @@
    "reqd": 1
   },
   {
+   "fetch_from": "employee.branch",
    "fieldname": "employee_branch",
    "fieldtype": "Link",
    "label": "Employee Branch",
    "options": "Branch"
+  },
+  {
+   "fieldname": "attendance_information_section",
+   "fieldtype": "Section Break",
+   "label": "Attendance Information"
+  },
+  {
+   "default": "Today",
+   "fieldname": "attendance_date",
+   "fieldtype": "Date",
+   "label": "Attendance Date",
+   "read_only": 1
+  },
+  {
+   "default": "Now",
+   "fieldname": "attendance_time",
+   "fieldtype": "Time",
+   "label": "Attendance Time"
+  },
+  {
+   "default": "0",
+   "fieldname": "verify_attendance",
+   "fieldtype": "Check",
+   "label": "Verify Attendance"
+  },
+  {
+   "fieldname": "gps_information_section",
+   "fieldtype": "Section Break",
+   "label": "GPS Information"
+  },
+  {
+   "fieldname": "latitude",
+   "fieldtype": "Float",
+   "label": "latitude",
+   "read_only": 1
+  },
+  {
+   "fieldname": "longitude",
+   "fieldtype": "Float",
+   "label": "longitude",
+   "read_only": 1
+  },
+  {
+   "fieldname": "distance_in_meters",
+   "fieldtype": "Float",
+   "label": "Distance In Meters",
+   "read_only": 1
+  },
+  {
+   "fieldname": "device_information_section",
+   "fieldtype": "Section Break",
+   "label": "Device Information"
+  },
+  {
+   "fieldname": "device_name",
+   "fieldtype": "Data",
+   "label": "Device Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "device_verified",
+   "fieldtype": "Data",
+   "label": "Device Verified",
+   "read_only": 1
+  },
+  {
+   "fieldname": "verification_result_section",
+   "fieldtype": "Section Break",
+   "label": "Verification Result"
+  },
+  {
+   "fieldname": "verified_branch",
+   "fieldtype": "Link",
+   "label": "Verified Branch",
+   "options": "Branch"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_cross_branch",
+   "fieldtype": "Check",
+   "label": "Is Cross Branch"
+  },
+  {
+   "fieldname": "verification_status",
+   "fieldtype": "Select",
+   "label": "Verification Status",
+   "options": "Draft\nVerified\nRejected\nOutside Allowed Area\nUnauthorized Device\nNo Branch Assignment\nDuplicate Attendance"
+  },
+  {
+   "fieldname": "verification_message",
+   "fieldtype": "Small Text",
+   "label": "Verification Message"
+  },
+  {
+   "fieldname": "system_audit_section",
+   "fieldtype": "Section Break",
+   "label": "System Audit"
+  },
+  {
+   "fieldname": "created_by_ip",
+   "fieldtype": "Data",
+   "label": "Created By IP"
+  },
+  {
+   "fieldname": "browser_info",
+   "fieldtype": "Small Text",
+   "label": "Browser Info"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-05-17 20:21:24.054269",
+ "modified": "2026-05-17 20:49:52.853890",
  "modified_by": "Administrator",
  "module": "Smart Attendance",
  "name": "Geo Attendance",
