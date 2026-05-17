@@ -10,7 +10,8 @@
   "naming_series",
   "employee",
   "employee_name",
-  "user_id"
+  "user_id",
+  "employee_branch"
  ],
  "fields": [
   {
@@ -45,12 +46,18 @@
    "label": "User ID",
    "options": "User",
    "reqd": 1
+  },
+  {
+   "fieldname": "employee_branch",
+   "fieldtype": "Link",
+   "label": "Employee Branch",
+   "options": "Branch"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-05-17 19:37:26.136773",
+ "modified": "2026-05-17 20:21:24.054269",
  "modified_by": "Administrator",
  "module": "Smart Attendance",
  "name": "Geo Attendance",
